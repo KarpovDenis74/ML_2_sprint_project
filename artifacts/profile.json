@@ -1,0 +1,15 @@
+{
+  "faithfulness": 4.7272727272727275,
+  "relevance": 4.333333333333333,
+  "correctness": 0.5303030303030303,
+  "gold_correctness": 0.6060606060606061,
+  "gap_refusal": 0.9,
+  "false_refusal": 0.3392857142857143,
+  "correct_by_kind": {
+    "exact": 0.6,
+    "semantic": 0.32,
+    "multi": 0.5625,
+    "gap": 0.9
+  },
+  "n_wrong": 31
+}
